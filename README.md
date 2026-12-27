@@ -209,7 +209,7 @@ I'm a backend engineer who thrives on turning complex business requirements into
 
 ## Current Projects
 
-### Rakaeiz Portal | Property Management & Subscription Billing Platform
+### Property Management & Subscription Billing Platform
 
 A multi-tenant SaaS portal for managing properties, subscriptions, and financial operations with full Qoyod ERP integration.
 
@@ -222,7 +222,7 @@ A multi-tenant SaaS portal for managing properties, subscriptions, and financial
 - **Bilingual** full Arabic/English with RTL support
 - **Infrastructure** ECS Fargate, RDS, ElastiCache, S3, Lambda, CloudWatch, Terraform IaC, GitHub Actions CI/CD
 
-### Rakaeiz Cleaning App | Building Cleaning Operations Platform
+### Building Cleaning Operations Platform
 
 A full-stack operations app for managing building cleaning visits, integrated with the Portal via event-driven architecture.
 
